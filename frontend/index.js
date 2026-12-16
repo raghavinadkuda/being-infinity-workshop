@@ -20,10 +20,6 @@ function toggleUser(){
     userGender.innerHTML=users[curId].gender;
     userImage.src=users[curId].image;
 }
-function toggleUser(){
-    curId=1-curId;
-    showUser();
-}
 function randomUser(){
     fetch("https://randomuser.me/api/")
     .then(function(res){

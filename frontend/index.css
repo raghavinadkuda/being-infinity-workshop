@@ -19,7 +19,7 @@ h1{
 .card button{
     width:70%;
     padding:15px;
-    margin-button:15px;
+    margin-bottom:15px;
     border-radius:30px;
     cursor: pointer;
 }
